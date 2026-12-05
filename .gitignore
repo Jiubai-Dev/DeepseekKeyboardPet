@@ -1,0 +1,15 @@
+/output/
+/node_modules/
+/.vs/
+*.user
+*.suo
+*.pdb
+*.zip
+*.exe
+!/蓝鲸键盘桌宠-v1.9.exe
+/previews/*
+!/previews/drag-demo.gif
+!/previews/keyboard-demo.gif
+!/previews/keyboard-layout.png
+!/previews/idle-320.png
+!/previews/idle-420.png
